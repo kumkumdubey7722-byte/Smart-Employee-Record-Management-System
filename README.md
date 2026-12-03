@@ -102,13 +102,16 @@ Through this project, I gained practical experience in:
 ## Application Screenshots
 
 ### 1. Login and Registration
-![Login and Registration](screenshots/login-screen.png)
+<img width="1911" height="987" alt="login-screen" src="https://github.com/user-attachments/assets/c7e8ab37-1f6b-4417-b8e5-1c9852ada9a0" />
+
 
 ### 2. Employee Dashboard
-![Employee Dashboard](screenshots/dashboard.png)
+<img width="1853" height="1000" alt="dashboard" src="https://github.com/user-attachments/assets/442debcb-f9d2-4d13-99e0-9cfaa01150ae" />
+
 
 ### 3. Employee Management
-![Employee Management](screenshots/dashboard-details.png)
+<img width="1857" height="1013" alt="dashboard-details" src="https://github.com/user-attachments/assets/e4160446-f4f2-410c-abd0-eaa95e6a7ca9" />
+
 
 ## Author
 
