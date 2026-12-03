@@ -1,0 +1,19 @@
+# Compiled Java files
+out/
+*.class
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment and secret files
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
