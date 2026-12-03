@@ -99,6 +99,17 @@ Through this project, I gained practical experience in:
 - Creating dashboard statistics and charts.
 - Using Git and GitHub for version control.
 
+## Application Screenshots
+
+### 1. Login and Registration
+![Login and Registration](screenshots/login-screen.png)
+
+### 2. Employee Dashboard
+![Employee Dashboard](screenshots/dashboard.png)
+
+### 3. Employee Management
+![Employee Management](screenshots/dashboard-details.png)
+
 ## Author
 
 **Kumkum Dubey**
